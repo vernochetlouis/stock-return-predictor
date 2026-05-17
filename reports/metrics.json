@@ -1,0 +1,48 @@
+{
+  "models": {
+    "random_forest": {
+      "n_days": 1003,
+      "ann_return": 0.18731441504629798,
+      "ann_vol": 0.17900955845738786,
+      "sharpe": 1.0426248393940194,
+      "sortino": 1.490758980060216,
+      "max_drawdown": -0.1756264216382052,
+      "total_return": 0.9805393851403248,
+      "hit_rate": 0.5423728813559322,
+      "directional_accuracy": 0.5349301397205589
+    },
+    "lstm": {
+      "n_days": 984,
+      "ann_return": -0.005593400712383456,
+      "ann_vol": 0.1799953409544619,
+      "sharpe": -0.03388970905491847,
+      "sortino": -0.04960480383019679,
+      "max_drawdown": -0.22688910581448063,
+      "total_return": -0.021664097375269753,
+      "hit_rate": 0.5040650406504065,
+      "directional_accuracy": 0.4923702950152594
+    }
+  },
+  "buy_and_hold_test": {
+    "n_days": 1003,
+    "ann_return": 0.13771572628466688,
+    "ann_vol": 0.17922312687779018,
+    "sharpe": 0.7826382851315132,
+    "sortino": 1.0848466225304303,
+    "max_drawdown": -0.24496380915025373,
+    "total_return": 0.6711801325692497,
+    "hit_rate": 0.5403788634097707
+  },
+  "monte_carlo": {
+    "bootstrap_sharpe_q05": 0.2506628415003853,
+    "bootstrap_sharpe_q95": 1.8324458995001072,
+    "permutation": {
+      "real_sharpe": 1.0426248393940194,
+      "p_value": 0.007,
+      "n_paths": 1000,
+      "null_mean_sharpe": 0.03490866351239174,
+      "null_q05": -0.617706545070775,
+      "null_q95": 0.6868674532911795
+    }
+  }
+}

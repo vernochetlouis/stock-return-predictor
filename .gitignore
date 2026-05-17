@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Caches
+.pytest_cache/
+
+# Data — never versioned
+data/raw/**
+data/processed/**
+data/interim/**
+data/external/**
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/interim/.gitkeep
+!data/external/.gitkeep
+
+# Trained model artefacts
+models/**
+!models/.gitkeep
+*.pkl
+*.joblib
+*.pt
+*.pth
+
+# Heavy outputs
+outputs/**
+!outputs/.gitkeep
+*.parquet
+*.feather
+
+# OS
+.DS_Store
+Thumbs.db

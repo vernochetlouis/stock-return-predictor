@@ -1,0 +1,29 @@
+# Stock Return Predictor — dependencies
+# Tested with Python 3.11.
+
+# Core
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+
+# ML
+scikit-learn>=1.4
+
+# Deep learning (LSTM)
+torch>=2.2
+
+# Market data
+yfinance>=0.2.40
+curl_cffi>=0.7  # bypass Yahoo rate-limiter by impersonating a browser
+
+# Plots
+matplotlib>=3.8
+seaborn>=0.13
+
+# Notebook stack
+jupyter>=1.0
+nbformat>=5.9
+ipython>=8.0
+
+# Tests
+pytest>=8.0
